@@ -1,0 +1,12 @@
+.header {
+    height: 80px;
+    background-color: var(--color-bg);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.wrapper {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 110px;
+}

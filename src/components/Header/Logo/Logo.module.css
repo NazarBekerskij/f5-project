@@ -1,0 +1,29 @@
+.logo {
+    display: block;
+    flex-shrink: 0;
+}
+
+
+.image {
+    width: 34.0px;
+    height: 22.0px;
+
+}
+
+
+@media (min-width: 768px) {
+    .image {
+        width: 82.0px;
+        height: 56.0px;
+
+    }
+}
+
+
+@media (min-width: 1200px) {
+    .image {
+        width: 82.0px;
+        height: 56.0px;
+
+    }
+}
