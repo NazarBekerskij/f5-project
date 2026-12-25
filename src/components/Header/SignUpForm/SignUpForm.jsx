@@ -24,6 +24,7 @@ function SignUpForm({onSubmit}) {
             type="text"
             name="username"
             placeholder="Username"
+            required
           />
         </label>
 
@@ -34,6 +35,7 @@ function SignUpForm({onSubmit}) {
             type="email"
             name="email"
             placeholder="E-Mail"
+            required
           />
         </label>
 
@@ -44,6 +46,7 @@ function SignUpForm({onSubmit}) {
             type="password"
             name="password"
             placeholder="Password"
+            required
           />
         </label>
 

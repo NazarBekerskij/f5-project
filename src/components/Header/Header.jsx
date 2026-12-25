@@ -3,6 +3,7 @@ import Modal from "../Modal/Modal";
 import Logo from "./Logo/Logo";
 import Navigation from "./Navigation/Navigation";
 import UserBar from "./UserBar/UserBar";
+import MobileMenu from "./MobileMenu/MobileMenu";
 import SignUpForm from "./SignUpForm/SignUpForm";
 import styles from "./Header.module.css";
 
@@ -10,10 +11,11 @@ function Header() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const openModal = () => setIsModalOpen(true);
 
-  
   const closeModal = useCallback(() => setIsModalOpen(false), []);
 
-  const handleSignUp = () => {
+  const handleSignUp = (user) => {
+    console.log(user);
+    
     closeModal();
   };
 
@@ -21,8 +23,13 @@ function Header() {
     <header className={styles.header}>
       <div className={`container ${styles.wrapper}`}>
         <Logo />
-        <Navigation />
-        <UserBar onSignUp={openModal} />
+
+        <div className={styles.desktopMenu}>
+          <Navigation />
+          <UserBar onSignUp={openModal} />
+        </div>
+
+        <MobileMenu onSignUp={openModal} />
       </div>
 
       {isModalOpen && (

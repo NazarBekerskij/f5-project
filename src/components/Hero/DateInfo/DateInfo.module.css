@@ -1,0 +1,17 @@
+.date {
+  font-size: 12px;
+}
+
+@media (min-width: 768px) {
+  .date {
+    padding-left: 30px;
+    font-size: 16px;
+    text-align: left;
+  }
+}
+
+@media (min-width: 1200px) {
+  .date {
+    font-size: 20px;
+  }
+}

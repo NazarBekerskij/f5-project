@@ -1,9 +1,18 @@
 .userBar {
-  margin-left: auto;
   display: flex;
+  flex-direction: column-reverse;
   align-items: center;
-  gap: 27px;
+  gap: 15px;
 }
+
+@media (min-width: 768px) {
+  .userBar {
+    flex-direction: row;
+    gap: 27px;
+    margin-left: auto;
+  }
+}
+
 
 .button {
   padding: 10px 20px;
