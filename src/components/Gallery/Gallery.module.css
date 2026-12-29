@@ -1,0 +1,69 @@
+.gallery {
+  display: none;
+}
+
+.title {
+  margin-bottom: 30px;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.item {
+  position: relative;
+}
+
+.image {
+  display: block;
+  object-fit: cover;
+}
+
+/* крайні фото */
+.item:nth-child(1) .image,
+.item:nth-child(5) .image {
+  width: 130px;
+  height: 140px;
+}
+
+/* сусідні з центром */
+.item:nth-child(2),
+.item:nth-child(4) {
+  z-index: 1;
+}
+
+.item:nth-child(2) .image,
+.item:nth-child(4) .image {
+  width: 160px;
+  height: 170px;
+}
+
+.item:nth-child(2) {
+  margin-left: -20px;
+}
+
+.item:nth-child(4) {
+  margin-right: -20px;
+}
+
+/* центральне фото */
+.item:nth-child(3) {
+  z-index: 2;
+  margin: 0 -20px;
+}
+
+.item:nth-child(3) .image {
+  width: 390px;
+  height: 210px;
+}
+
+@media (min-width: 1200px) {
+  .gallery {
+    display: block;
+    padding-bottom: 80px;
+  }
+}

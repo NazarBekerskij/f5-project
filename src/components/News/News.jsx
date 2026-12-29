@@ -8,13 +8,15 @@ function News() {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState(null);
 
+  const [page, setPage] = useState(1)
+
   useEffect(() => {
     const loadNews = async () => {
       setIsLoading(true);
 
       try {
-        const data = await fetchPetsNews();
-        setNews(data);
+        const data = await fetchPetsNews(page);
+        setNews((prev) => (page === 1 ? data : [...prev, ...data]));
       } catch (err) {
         setError(err.message);
       } finally {
@@ -22,7 +24,11 @@ function News() {
       }
     };
     loadNews();
-  }, []);
+  }, [page]);
+
+  const handleLoadMore = () => {
+    setPage((prev) => prev + 1)
+  }
 
   return (
     <section className={styles.news}>
@@ -37,7 +43,7 @@ function News() {
             <NewsItem key={id} image={image} title={title} url={url} />
           ))}
         </ul>
-        <button type="button" className={styles.button}>
+        <button onClick={handleLoadMore} type="button" className={styles.button}>
           See more
         </button>
       </div>

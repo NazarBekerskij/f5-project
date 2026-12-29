@@ -1,3 +1,4 @@
+import Gallary from './components/Gallery/Gallery'
 import Header from './components/Header/Header'
 import Hero from './components/Hero/Hero'
 
@@ -13,6 +14,7 @@ function App() {
      <main>
      <Hero/>
      <News/>
+     <Gallary/>
      </main>
      
     </>
