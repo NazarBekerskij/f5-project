@@ -1,0 +1,102 @@
+.footer {
+  padding: 50px 0;
+  background-color: var(--color-accent);
+}
+
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 103px;
+}
+
+.address {
+    font-style: normal;
+}
+
+.title {
+    margin-bottom: 10px;
+    font-style: 14px;
+    font-weight: 500;
+}
+
+
+.text {
+    font-style: 10px;
+    line-height: 1.3;
+}
+
+.socials {
+  display: flex;
+  gap: 16px;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  height: 36px;
+  font-size: 18px;
+  color: var(--color-text-light);
+  border-radius: 50%;
+  transition: transform var(--transition);
+}
+
+.social:hover {
+  transform: scale(1.1);
+}
+
+.instagram {
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+.facebook {
+  background-color: #3b5998;
+}
+
+.whatsapp {
+  background-color: #25d366;
+}
+
+@media (min-width: 768px) {
+  .footer {
+    padding: 60px 0;
+  }
+
+  .wrapper {
+    gap: 60px;
+  }
+
+  .title {
+    font-size: 14px;
+  }
+
+  .text {
+    font-size: 12px;
+  }
+
+  .social {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .footer {
+    padding: 80px 0;
+  }
+
+  .wrapper {
+    gap: 90px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .text {
+    font-size: 14px;
+  }
+}
